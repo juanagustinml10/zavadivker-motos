@@ -2,7 +2,7 @@ import * as React from 'react';
 import { Link } from '@/components/shared/Link';
 import { Logo } from '@/components/shared/Logo';
 import { buildWhatsAppLink, BUSINESS } from '@/lib/constants';
-import { ArrowUpRight, LockKeyhole, MapPin, MessageCircle } from 'lucide-react';
+import { ArrowUpRight, MapPin, MessageCircle } from 'lucide-react';
 
 const LINKS = [
   { label: 'Inicio', to: '/' },
@@ -102,13 +102,6 @@ export const Footer: React.FC = () => (
           <p className="text-xs text-zv-ink-500">
             © {CURRENT_YEAR} {BUSINESS.name} · {BUSINESS.address}
           </p>
-          <Link
-            to="/admin/login"
-            className="mt-4 inline-flex min-h-10 items-center gap-2 border border-white/15 px-3 py-2 text-[11px] text-zv-ink-400 transition-colors hover:border-zv-orange hover:text-white"
-          >
-            <LockKeyhole size={13} className="shrink-0 text-zv-orange-soft" aria-hidden="true" />
-            Acceso administrativo
-          </Link>
         </div>
         <p className="max-w-2xl text-xs leading-relaxed text-zv-ink-600 lg:text-right">
           Fotografías: Unsplash / Wikimedia Commons (CC0 1.0).
